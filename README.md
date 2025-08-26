@@ -1,29 +1,17 @@
-# counter
+# 🛠️ Vue.js Jobs CRUD Web App
 
-This template should help get you started developing with Vue 3 in Vite.
+A simple Vue.js web application for managing job listings.
+It allows users to **view**, **create**, **update**, and **delete** jobs.
 
-## Recommended IDE Setup
+## 🚀 Features
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+* View a list of job entries
+* Add new job listings
+* Edit existing job entries
+* Delete jobs from the list
 
-## Customize configuration
+## 📦 Technologies Used
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+* Vue.js (Composition API)
+* JSON Server (for mocking backend)
+* Tailwind (for styling)
